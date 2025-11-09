@@ -54,76 +54,19 @@
           WhatsApp
         </a>
       </div>
+
       <div class="row">
         <a class="btn" href="tel:+919526595689">
           <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M6.6 10.8a15.7 15.7 0 0 0 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.2 1 .4 2 .7 3.1.8.5 0 .9.5.9 1v3.4c0 .6-.4 1-1 1A17.6 17.6 0 0 1 2 6c0-.6.4-1 1-1h3.4c.5 0 1 .4 1 .9.1 1.1.4 2.2.8 3.1.2.4.1.9-.2 1.2l-2.4 2.6z"/></svg>
           Call
         </a>
-        <a class="btn" id="copyBtn" href="#" onclick="copyNumber(event)">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M16 1H4a2 2 0 0 0-2 2v12h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg>
-          Copy Number
-        </a>
-        <a class="btn" href="sms:+919526595689?body=Hi%20Raijin">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm0 12H6l-2 2V4h16v10z"/></svg>
-          SMS
-        </a>
-        <a class="btn" id="saveBtn" href="#" onclick="openQR(event)"">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 7a7 7 0 0 1 14 0v1H5v-1z"/></svg>
-          Show QR to Save Contact
+        <a class="btn" download="Raijin.vcf" href='data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ARaijin%0ATEL%3BTYPE%3DCELL%3A%2B91%209526595689%0AEND%3AVCARD'>
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M5 20h14a1 1 0 0 0 1-1v-7h-2v6H6V6h6V4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1zm8-10v3h3l-6 6-3-3 6-6zm6-7h-5v2h2.6l-8 8 1.4 1.4 8-8V9h2V3z"/></svg>
+          Save Contact (VCF)
         </a>
       </div>
 
       <footer>
-        <span class="accent">Tip:</span> Use <strong>Show QR to Save Contact</strong> on iPhone/Android to save me directly. Copy Number works everywhere.
-      </footer>
-
-      <div id="qrModal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(2px);">
-        <div style="background:#121316;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px;max-width:92vw;text-align:center">
-          <h2 style="margin:0 0 8px 0;font-size:18px">Scan to add contact</h2>
-          <p style="margin:0 0 12px 0;color:#9aa0a6;font-size:14px">Open your phone's Camera and scan. Most iOS/Android phones will offer “Add to Contacts”.</p>
-          <img id="qrImg" alt="Contact QR" style="width:280px;height:280px;border-radius:12px"/>
-          <div style="margin-top:12px">
-            <button onclick="closeQR()" style="background:#1a1b20;border:1px solid rgba(255,255,255,.08);padding:10px 14px;border-radius:10px;color:#fff;font-weight:600">Close</button>
-          </div>
-        </div>
-      </div>
-
-      <script>
-        const VCARD = `BEGIN:VCARD
-VERSION:3.0
-FN:Raijin
-TEL;TYPE=CELL:+91 9526595689
-END:VCARD`;
-        function copyNumber(e){
-          e.preventDefault();
-          const num = "+919526595689";
-          navigator.clipboard.writeText(num).then(()=>{
-            const btn = document.getElementById('copyBtn');
-            btn.lastChild.textContent = ' Copied!';
-            setTimeout(()=>{ btn.lastChild.textContent = ' Copy Number'; }, 1200);
-          }).catch(()=>{ alert('Number: +91 9526595689'); });
-        }
-        // Show QR modal using Google Chart API (simple + widely supported)
-        function openQR(e){
-          e.preventDefault();
-          const modal = document.getElementById('qrModal');
-          const img = document.getElementById('qrImg');
-          const data = encodeURIComponent(VCARD);
-          img.src = `https://chart.googleapis.com/chart?cht=qr&chs=300x300&chld=Q|1&chl=${data}`;
-          modal.style.display = 'flex';
-        }
-        function closeQR(){ document.getElementById('qrModal').style.display = 'none'; }
-        // (Optional) still provide a downloadable VCF if user long-presses
-        function saveVCard(e){
-          e.preventDefault();
-          const blob = new Blob([VCARD], { type: 'text/vcard;charset=utf-8' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url; a.download = 'Raijin.vcf';
-          document.body.appendChild(a); a.click();
-          URL.revokeObjectURL(url); a.remove();
-        }
-      </script>
         <span class="accent">Tip:</span> You can add this page to your bio or share as a QR later.
       </footer>
     </section>
