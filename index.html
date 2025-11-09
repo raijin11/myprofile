@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raijin – Profile</title>
+  <meta name="description" content="Links to Raijin’s Instagram, Facebook, LinkedIn and WhatsApp with quick contact actions." />
+  <style>
+    :root{--bg:#0b0b0c;--card:#121316;--text:#ffffff;--muted:#9aa0a6;--accent:#d4af37;--btn:#1a1b20;--btnHover:#23252b}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:radial-gradient(1200px 800px at 10% -10%,#21222a 0%,#0b0b0c 60%);color:var(--text)}
+    .wrap{min-height:100svh;display:grid;place-items:center;padding:24px}
+    .card{width:min(720px,100%);background:linear-gradient(180deg,rgba(212,175,55,0.08),transparent 200px),var(--card);border:1px solid rgba(255,255,255,.06);border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.4);padding:28px}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#2a2b31, #181a1f);border:1px solid rgba(255,255,255,.08);font-weight:700;color:var(--accent)}
+    h1{font-size:28px;line-height:1.1;margin:0} .handle{color:var(--muted);font-size:14px;margin-top:4px}
+    .bio{margin:16px 0 8px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .btn{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.08);background:var(--btn);padding:14px 16px;border-radius:14px;text-decoration:none;color:var(--text);font-weight:600;transition:transform .08s ease, background .2s}
+    .btn:hover{background:var(--btnHover);transform:translateY(-1px)}
+    .btn .ico{width:20px;height:20px;display:inline-block}
+    .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    footer{margin-top:18px;color:var(--muted);font-size:12px}
+    .accent{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header>
+        <div class="avatar" aria-hidden="true">RJ</div>
+        <div>
+          <h1>Raijin</h1>
+          <div class="handle">@its.raijin_</div>
+        </div>
+      </header>
+
+      <p class="bio">Hey! Here are my official links and quick contact buttons. Tap any to open.</p>
+
+      <div class="grid" role="list">
+        <a class="btn" role="listitem" href="https://instagram.com/its.raijin_" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm6.25-.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+          Instagram
+        </a>
+        <a class="btn" role="listitem" href="https://www.facebook.com/share/1A5pFbxbfH/" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M13.5 22v-8h2.3l.3-3h-2.6V9.2c0-.9.3-1.5 1.6-1.5H16V5.1c-.3 0-1.2-.1-2.2-.1-2.1 0-3.5 1.3-3.5 3.7V11H8v3h2.3v8h3.2z"/></svg>
+          Facebook
+        </a>
+        <a class="btn" role="listitem" href="https://www.linkedin.com/in/sajin-jaison-b827bb278?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 8.98h4v12H3v-12zM9 9h3.8v1.6h.1c.5-.9 1.7-1.8 3.5-1.8 3.8 0 4.5 2.5 4.5 5.7V21h-4v-4.9c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21H9V9z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" role="listitem" href="https://wa.me/919526595689?text=Hi%20Raijin" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M20 3.9A10 10 0 0 0 3.7 17.4L3 21l3.7-.7A10 10 0 1 0 20 3.9zm-8 1.8a8 8 0 0 1 6.3 12.8l-.4.6-2.2-.4a7.9 7.9 0 0 1-3.7-1.4 8.8 8.8 0 0 1-3-3.1c-.5-.9-.6-1.6-.6-2.1 0-1.6 1-2.8 2.5-2.8.6 0 1 .1 1.3.9l.5 1.2c.1.3 0 .5-.2.7l-.6.6c.6 1.1 1.5 2 2.6 2.7l.6-.6c.2-.2.5-.3.7-.2l1.2.5c.4.2.7.7.8 1.2 0 1.6-1.3 2.5-2.9 2.5-.5 0-1.2-.1-2.1-.6-1.2-.7-2.2-1.6-3.1-2.9-.6-.9-.8-1.7-.8-2.3 0-1.6 1-2.9 2.5-2.9z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+
+      <div class="row">
+        <a class="btn" href="tel:+919526595689">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M6.6 10.8a15.7 15.7 0 0 0 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.2 1 .4 2 .7 3.1.8.5 0 .9.5.9 1v3.4c0 .6-.4 1-1 1A17.6 17.6 0 0 1 2 6c0-.6.4-1 1-1h3.4c.5 0 1 .4 1 .9.1 1.1.4 2.2.8 3.1.2.4.1.9-.2 1.2l-2.4 2.6z"/></svg>
+          Call
+        </a>
+        <a class="btn" download="Raijin.vcf" href='data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ARaijin%0ATEL%3BTYPE%3DCELL%3A%2B91%209526595689%0AEND%3AVCARD'>
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M5 20h14a1 1 0 0 0 1-1v-7h-2v6H6V6h6V4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1zm8-10v3h3l-6 6-3-3 6-6zm6-7h-5v2h2.6l-8 8 1.4 1.4 8-8V9h2V3z"/></svg>
+          Save Contact (VCF)
+        </a>
+      </div>
+
+      <footer>
+        <span class="accent">Tip:</span> You can add this page to your bio or share as a QR later.
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
